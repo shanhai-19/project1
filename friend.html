@@ -1,0 +1,91 @@
+<!--
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="friend.html"  method="post">
+        输入线索<input type="text" id="s" >
+        <input type="submit" value="搜索">
+    </form>
+
+    <script>
+      var a = document.getElementById('s').value ; 
+      a.onsubmit = function() 
+      { 
+        if(a === 15116370903){
+        alert("都知道我电话号码了，这不给我打个电话？")
+       }
+       else{
+        alert("不对")
+       }
+    }
+
+
+    </script>
+</body>
+
+
+</html>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm" action="friend.html" method="post">
+        输入线索：<input type="text" id="s" >
+        <input type="submit" value="搜索">
+    </form>
+<p>
+    提示（共6条线索）：<br>
+    1.guess<br>
+    2.我的笔名<br>
+    3.你的名字<br>
+    4.你的生日<br>
+    5.你的礼物<br>
+    6.我最显然的爱好<br>
+
+
+</p>
+    <script>
+        var form = document.getElementById('myForm');
+
+        form.onsubmit = function (event) {
+            event.preventDefault();  // 阻止页面刷新
+
+            var a = document.getElementById('s').value;  // 取输入的内容
+
+            if (a === "15116370903") {
+                alert("都知道我电话号码了，这不给我打个电话？");
+            }
+            else if(a === "不过山海关"){
+                alert("我的笔名，好听吧")
+            }
+            else if(a === "文全"){
+                alert("文以载志，用智圆全，是谓文全")
+            }
+            else if(a === "12.17"){
+                alert("你的生日我记住了，这是一个重大的日子")
+            }
+            else if(a === "单片机"){
+                alert("玩的如何？")
+            }
+            else if(a === "音乐" || "music"){
+                alert("一生挚爱。去我的音乐看看吧，有些歌呢哈哈")
+            }
+            else {
+                alert("没有信息");
+            }
+        }
+    </script>
+</body>
+</html>
